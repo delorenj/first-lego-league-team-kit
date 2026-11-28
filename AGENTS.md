@@ -204,12 +204,12 @@ which triages by "do you want to own the data?" / "do you have a domain?" / "fre
 ## 7. Conventions (this is a pjangler CommonProject)
 
 - **AGENTS.md is canonical.** Edit it, then run `mise run link-agentfiles` (or just re-enter the dir) to refresh the `CLAUDE.md`/`GEMINI.md` symlinks. Never edit `CLAUDE.md`/`GEMINI.md` directly.
-- **mise** runs the show: `op inject -i .env.op > .env` on enter (secrets come from 1Password — never commit `.env`), agent-file linking, and codegraph if present.
+- **mise** runs the show: `op inject -i .env.op > .env` on enter (secrets come from DeLoSecrets — never commit `.env`), agent-file linking, and codegraph if present.
 - **Versioning:** managed by `mise run version:*` (semver across all version-bearing files). Bump on releases; never hand-edit version literals — derive from the manifest.
 - **Tickets:** Plane board, workspace `33god`, identifier `LEGO` (`.project.json`). For board ops (triage, "what's next", record decisions) use the **`momo`** skill/agent — it runs the board; **master-builder** does the hands-on design+build. Keep those roles distinct.
 - **BMAD** is installed (`_bmad/`, output → `_bmad-output/`). Formal product work flows through it: **product brief → PRD → architecture → epics/stories → dev**. No planning artifacts exist yet — the next formal step is a product brief/PRD for the kit.
 - **Memory:** Hindsight bank is **`legofirst`**. Retain non-obvious decisions: `hindsight memory retain legofirst "…" --context <architecture|conventions|decisions>`.
-- **Secrets:** check `.env` → `~/.config/zshyzsh/secrets.zsh` → 1Password before asking. Never bake a secret, personal URL, or real email into the shipped template — those are config.
+- **Secrets:** check `.env` → `~/.config/zshyzsh/secrets.zsh` → DeLoSecrets before asking. Never bake a secret, personal URL, or real email into the shipped template — those are config.
 
 ---
 

@@ -19,7 +19,7 @@ run = "'{{config_root}}/.mise/scripts/materialize-env.sh'"
 run = "[ -f '{{config_root}}/.mise/scripts/codegraph.sh' ] && '{{config_root}}/.mise/scripts/codegraph.sh' || true"
 
 [tasks."hindsight:setup"]
-description = "Provision this dev's shared project Hindsight key from 1Password into .env (op inject)"
+description = "Provision this dev's shared project Hindsight key from DeLoSecrets into .env (op inject)"
 run = "'{{config_root}}/.mise/scripts/hindsight-setup.sh'"
 
 [tasks."site:build"]
